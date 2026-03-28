@@ -1,1 +1,5 @@
 kodi_data/
+.env
+plugin.*/
+dist/
+*.zip
